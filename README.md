@@ -11,3 +11,5 @@ Thanks for your support.
 
 Best regards,
 Chawki
+
+curl -sv --noproxy '*' --connect-timeout 5 -o /dev/null https://gateway-rhapsody-int.pf.dev.echonet 2>&1 | grep -E 'Trying|Connected|timed out'
